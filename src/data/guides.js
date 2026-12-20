@@ -264,10 +264,10 @@ export const GUIDES = [
 
   {
     slug: 'tile-prices-sri-lanka',
-    seoTitle: 'Tile Prices in Sri Lanka (2026)',
+    seoTitle: 'Tile Prices in Sri Lanka (2026) – Price per Sq Ft',
     cat: 'Price Guide',
     title: 'Tile Prices in Sri Lanka (2026): Ceramic, Porcelain & Large Format',
-    excerpt: 'Current tile price ranges by size and type — ceramic, porcelain, vitrified and large format — plus what drives the price up or down.',
+    excerpt: 'Compare indicative 2026 ceramic and porcelain tile prices per piece and square foot in Sri Lanka, including 60×60 and 60×120 cm tiles.',
     icon: '🏷️',
     bg: 'linear-gradient(135deg,#C2542B,#C2542B)',
     accentColor: '#C2542B',
@@ -282,7 +282,7 @@ export const GUIDES = [
       },
       {
         h: 'Tile Price List by Size (2026)',
-        p: ['These are typical retail ranges across Sri Lankan tile shops. Festival discounts of 10–20% are common, and B-grade stock is cheaper but may vary in shade and size.'],
+        p: ['These are existing 2026 indicative retail ranges, not independently verified current store prices. Compare written quotes for the same size, grade and batch; B-grade stock may vary in shade and size.'],
         table: [
           { size: '30×30 cm ceramic (floor)', pricePerTile: 'Rs. 90 – 250', perSqFt: 'Rs. 95 – 260' },
           { size: '30×60 cm ceramic (wall)', pricePerTile: 'Rs. 250 – 600', perSqFt: 'Rs. 130 – 310' },
@@ -308,7 +308,7 @@ export const GUIDES = [
         h: 'Don\'t Forget the Installation Cost',
         p: [
           'The tile itself is typically only 40–60% of your total project cost. Labour (Rs. 100–250/sq.ft), adhesive (Rs. 50–120/sq.ft depending on tile size), grout, clips and possibly screed make up the rest.',
-          'Use the free TilersHub tile calculator to get a complete estimate including material quantities — bags of adhesive, kilograms of grout and cement for screed — then post your project to get real quotes from verified tilers.',
+          'Use the TilersHub tile calculator to estimate quantities and costs, then post your project on WedaHub to request current quotes.',
         ],
       },
     ],
@@ -323,10 +323,10 @@ export const GUIDES = [
 
   {
     slug: 'tiling-labour-charges-sri-lanka',
-    seoTitle: 'Tiling Labour Charges Sri Lanka (2026)',
+    seoTitle: 'Tiling Labour Charges Sri Lanka (2026) – Per Sq Ft',
     cat: 'Price Guide',
     title: 'Tiling Labour Charges in Sri Lanka (2026): Rates Per Square Foot',
-    excerpt: 'What tilers actually charge in 2026 — floor vs wall rates, large-format premiums, Colombo vs regional prices, and how to avoid overpaying.',
+    excerpt: 'Compare indicative 2026 floor and wall tiling labour charges per square foot in Sri Lanka, including large-format tiles and quote exclusions.',
     icon: '👷',
     bg: 'linear-gradient(135deg,#C2542B,#22513B)',
     accentColor: '#C2542B',
@@ -335,7 +335,7 @@ export const GUIDES = [
       {
         h: 'Current Tiling Labour Rates (2026)',
         p: [
-          'Tiling labour in Sri Lanka is charged per square foot, and the rate depends mainly on tile size, surface (floor vs wall), pattern complexity and location. The national range is Rs. 100–250 per sq.ft, with Colombo and suburbs at the higher end.',
+          'Tiling labour in Sri Lanka is charged per square foot, and the rate depends mainly on tile size, surface (floor vs wall), pattern complexity and location. The existing 2026 guide uses Rs. 100–250 per sq.ft as an indicative budgeting range, not a verified national average or current quote; specialist work may cost more.',
         ],
         table: [
           { work: 'Floor tiling — 30×30 to 60×60 cm', rate: 'Rs. 100 – 160 / sq.ft', notes: 'Standard straight-lay' },
@@ -361,7 +361,7 @@ export const GUIDES = [
         h: 'How to Compare Quotes Fairly',
         p: [
           'Always ask whether the quote is labour-only or includes adhesive, grout and clips. Ask for the rate per square foot in writing, whether screeding is included, and who pays for tile cutting blades. A cheap headline rate that excludes materials often ends up costlier.',
-          'The fastest way to see the real market rate for your job: post it free on TilersHub. Verified tilers in your district send WhatsApp quotes you can compare side by side — no commission added.',
+          'For current project-specific rates, request comparable written quotes from local tilers through WedaHub. Confirm scope, materials, payment terms and availability before hiring.',
         ],
       },
     ],
@@ -370,15 +370,16 @@ export const GUIDES = [
       'Wall tiling costs more than floor tiling — more cuts, slower work',
       'Confirm labour-only vs materials-included before comparing quotes',
       'Uneven floors add screed cost: Rs. 100–120/sq.ft',
-      'Get 3+ quotes via TilersHub to see your district\'s real rate',
+      'Compare written quotes from local tilers through WedaHub',
     ],
   },
 
   {
     slug: 'gypsum-ceiling-prices-sri-lanka',
+    seoTitle: 'Gypsum Ceiling Price in Sri Lanka (2026) – Per Sq Ft',
     cat: 'Price Guide',
     title: 'Gypsum & iPanel Ceiling Prices in Sri Lanka (2026)',
-    excerpt: 'Ceiling cost per square foot in 2026 — gypsum board, iPanel/PVC and 2×2 suspended ceilings — with material and labour breakdowns.',
+    excerpt: 'Compare indicative installed gypsum, iPanel/PVC and suspended ceiling costs per square foot in Sri Lanka. Estimate your own ceiling budget using the calculator.',
     icon: '🏛️',
     bg: 'linear-gradient(135deg,#22513B,#22513B)',
     accentColor: '#22513B',
@@ -388,7 +389,7 @@ export const GUIDES = [
         h: 'Ceiling Options and What They Cost',
         p: [
           'The three most popular ceiling systems in Sri Lankan homes are gypsum board (smooth, paintable, premium look), iPanel/PVC strip ceilings (waterproof, low maintenance) and 2×2 suspended tile ceilings (cheapest, common in commercial spaces).',
-          'Prices below are complete installed rates — frame, boards/panels and labour — as of 2026. Complex designs, bulkheads and cove lighting recesses cost more.',
+          'The figures below are existing 2026 budgeting estimates for frame, boards/panels and labour, not independently verified current supplier quotes. Complex designs, bulkheads, painting and lighting may cost extra.',
         ],
         table: [
           { type: 'Gypsum board ceiling (plain)', installed: 'Rs. 380 – 550 / sq.ft', notes: 'Paint extra; premium smooth finish' },
@@ -402,8 +403,8 @@ export const GUIDES = [
         h: 'Gypsum vs iPanel: Which Should You Choose?',
         bullets: [
           'Gypsum: seamless painted finish, best looks, allows recessed lighting — but damaged by leaks',
-          'iPanel/PVC: fully waterproof, no painting, quick install — visible joints, fewer design options',
-          'Humid areas (bathrooms, kitchens): iPanel or moisture-resistant gypsum only',
+          'iPanel/PVC: moisture-resistant panels, no painting, quick installation — joints, frame and fixings still need appropriate wet-area detailing',
+          'Humid areas: choose a ceiling system rated by its manufacturer for the exposure, with adequate ventilation; moisture-resistant gypsum is not waterproof',
           'Living rooms/bedrooms: gypsum gives the cleanest architectural result',
         ],
       },
@@ -411,7 +412,7 @@ export const GUIDES = [
         h: 'What Affects Your Final Price',
         p: [
           'Ceiling height (scaffolding above 12 ft costs more), room shape, the frame system used (metal furring vs timber), the board brand, and access for wiring all move the price. Always get the rate per square foot in writing with the frame specification.',
-          'Post your ceiling project free on TilersHub — verified gypsum and iPanel installers in your district will quote via WhatsApp so you can compare complete installed rates.',
+          'Use the ceiling calculator to compare your own quoted installed rates, then post a ceiling project on WedaHub to request suitable providers.',
         ],
       },
     ],
@@ -420,7 +421,7 @@ export const GUIDES = [
       'iPanel/PVC (Rs. 280–420/sq.ft) is the practical choice for wet areas',
       'Design features like bulkheads and cove lighting nearly double gypsum costs',
       'Always confirm the frame system and board brand in the quote',
-      'Compare installer quotes free on TilersHub',
+      'Request and compare ceiling installer quotes on WedaHub',
     ],
   },
 ]

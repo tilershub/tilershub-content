@@ -7,14 +7,14 @@ import { BLOG_POSTS } from '../lib/blog-posts.js'
   <section class="resource-intro">
     <p class="eyebrow">TILERSHUB · SRI LANKA</p>
     <h1>Tiling guides, costs &amp;<br />tile calculator for Sri Lanka.</h1>
-    <p>Plan floor and bathroom tiling with practical guides to tile selection, installation and waterproofing. Calculate tile quantities and compare labour and material costs before asking for quotes.</p>
+    <p>Plan floor and bathroom tiling with practical guides to tile selection, installation and waterproofing. Compare tile, tiling labour and ceiling prices, calculate quantities and estimate costs before asking for quotes.</p>
     <div class="resource-actions"><a class="resource-button" href="/estimator">Estimate your cost</a><a href="/guides">Browse guides →</a></div>
   </section>
   <section class="resource-section" aria-labelledby="planning-guides">
     <h2 id="planning-guides">Plan your tiling project</h2>
     <div class="resource-grid">
       <a class="resource-card" href="/estimator"><span aria-hidden="true">📐</span><h3>Tile quantity &amp; cost calculator</h3><p>Enter your area, tile size and prices to estimate tiles, wastage, labour and materials.</p><small>Calculate your estimate →</small></a>
-      {GUIDES.filter(g => ['tiling-cost-guide-sri-lanka', 'tile-prices-sri-lanka', 'tiling-labour-charges-sri-lanka', 'how-to-choose-tile-size', 'understanding-tile-grades'].includes(g.slug)).map(guide => <a class="resource-card" href={`/guides/${guide.slug}/`}><span aria-hidden="true">{guide.icon}</span><h3>{guide.title}</h3><p>{guide.excerpt}</p><small>Read guide →</small></a>)}
+      {GUIDES.filter(g => ['gypsum-ceiling-prices-sri-lanka', 'tile-prices-sri-lanka', 'tiling-labour-charges-sri-lanka', 'tiling-cost-guide-sri-lanka', 'how-to-choose-tile-size', 'understanding-tile-grades'].includes(g.slug)).map(guide => <a class="resource-card" href={`/guides/${guide.slug}/`}><span aria-hidden="true">{guide.icon}</span><h3>{guide.title}</h3><p>{guide.excerpt}</p><small>Read guide →</small></a>)}
     </div>
   </section>
   <section class="resource-section">

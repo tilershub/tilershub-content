@@ -33,6 +33,11 @@ const CASES = [
   ['/blog/how-to-choose-a-tiler', 200],
   ['/guides', 200],
   ['/estimator', 200],
+  ['/robots.txt', 200],
+  ['/sitemap.xml', 200],
+  ['/guides/gypsum-ceiling-prices-sri-lanka/', 200],
+  ['/guides/tile-prices-sri-lanka/', 200],
+  ['/guides/tiling-labour-charges-sri-lanka/', 200],
   // Unmatched paths must render the 404 page, not throw. Google reads a
   // sustained 5xx as "site is down" and stops processing the URL; a 404 or a
   // 301 is information it can act on.
@@ -126,6 +131,12 @@ for (const [path, status, location] of CASES) {
 // Sitemap URLs must be final 200 responses, with matching canonicals. Following
 // redirects here would hide the exact sitemap regression this check prevents.
 try {
+  const robots = await fetch(BASE + '/robots.txt', { redirect: 'manual' });
+  if (!robots.ok || !(await robots.text()).includes('Sitemap: https://tilershub.lk/sitemap.xml')) failures.push('robots sitemap declaration missing');
+  const home = await fetch(BASE + '/').then(r => r.text());
+  for (const slug of ['gypsum-ceiling-prices-sri-lanka','tile-prices-sri-lanka','tiling-labour-charges-sri-lanka']) if (!home.includes('/guides/' + slug + '/')) failures.push('homepage missing key guide: ' + slug);
+  const ceiling = await fetch(BASE + '/guides/gypsum-ceiling-prices-sri-lanka/').then(r => r.text());
+  if (!ceiling.includes('id="ceiling-cost-form"') || !ceiling.includes('id="ceiling-result"')) failures.push('ceiling calculator missing');
   const sitemap = await fetch(BASE + '/sitemap.xml')
   const xml = await sitemap.text()
   const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1])
