@@ -64,7 +64,7 @@ const faqSchema = faqPairs.length >= 2 ? JSON.stringify({
   </div>
 
   <!-- Article + Sidebar -->
-  <div style="max-width:1060px;margin:0 auto;padding:48px 20px 64px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:48px;align-items:start;">
+  <div class="guide-grid" style="max-width:1060px;margin:0 auto;padding:48px 20px 64px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:48px;align-items:start;">
 
     <!-- Article Body -->
     <article style="min-width:0;">
@@ -217,8 +217,8 @@ const faqSchema = faqPairs.length >= 2 ? JSON.stringify({
   .price-summary button { padding:12px; border:0; border-radius:6px; background:var(--navy); color:white; font:inherit; font-weight:700; cursor:pointer; }
   .price-summary output { font-size:1.15rem; font-weight:700; }
   @media (max-width: 767px) {
-    div[style*="grid-template-columns:1fr 300px"] {
-      grid-template-columns: 1fr !important;
+    .guide-grid {
+      grid-template-columns: minmax(0,1fr) !important;
     }
     aside { position: static !important; }
   }
